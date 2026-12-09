@@ -1,86 +1,62 @@
 
-/* STAGEFITNESS — PREMIUM BLUE FINISH */
+/* =========================================
+   SELECTED STAGEFITNESS SECTIONS ONLY
+   Premium Blue Appearance
+========================================= */
 
-/* Main brand colours */
-:root {
-  --primary: #087cff;
-  --primary-dark: #0056c7;
+/* 1. POPULAR CLASSES */
+.card-grid .class-card {
+    border: 1px solid #e1efff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(8, 124, 255, 0.09);
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
-/* Correct hero image location */
-.hero {
-  background-image:
-    linear-gradient(90deg, rgba(10,18,26,.88), rgba(10,18,26,.48)),
-    url("images/hero.jpg");
+.card-grid .class-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(8, 124, 255, 0.17);
 }
 
-/* Blue logo */
-.logo-mark {
-  background: linear-gradient(135deg, #087cff, #00cfff);
-  box-shadow: 0 3px 14px rgba(8,124,255,.25);
+.card-grid .class-card .tag {
+    color: #087cff;
 }
 
-/* Blue heading highlights */
-.accent {
-  color: #00b9e8;
+.card-grid .class-card .card-body a {
+    color: #087cff;
 }
 
-.hero h1 span {
-  color: #55d9ff;
+/* 2. MEMBER STORIES */
+.quote-card {
+    background: linear-gradient(135deg, #102b49, #087cff);
+    border: 1px solid #268fff;
+    box-shadow: 0 10px 28px rgba(8, 124, 255, 0.16);
+    border-radius: 18px;
 }
 
-/* Professional blue buttons */
-.btn {
-  background: linear-gradient(135deg, #087cff, #0056c7);
-  transition: .25s ease;
+.quote-card .quote-name {
+    color: #a9e7ff;
 }
 
-.btn:hover {
-  background: #0056c7;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(8,124,255,.25);
+/* 3. WEEKLY CLASS TIMETABLE */
+.table-wrap {
+    border: 1px solid #d9eaff;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(8, 124, 255, 0.09);
 }
 
-/* Active navigation */
-.nav-links a:hover,
-.nav-links a.active {
-  background: #087cff;
+.table-wrap thead th {
+    background: linear-gradient(135deg, #087cff, #0056c7);
 }
 
-/* Blue offer banner */
-.offer-banner {
-  background: #edf6ff;
-  border-left-color: #087cff;
+.table-wrap tbody tr:nth-child(even) td {
+    background: #edf6ff;
 }
 
-.offer-banner strong,
-.tick-list li::before,
-.tag {
-  color: #087cff;
+.table-wrap tbody tr:hover td {
+    background: #dceeff;
 }
 
-/* Soft card hover effect */
-.class-card {
-  transition: transform .25s ease, box-shadow .25s ease;
-}
-
-.class-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 28px rgba(8,124,255,.13);
-}
-
-/* Opening hours */
-.info-box {
-  border-top-color: #087cff;
-}
-
-/* Footer links */
-.footer-grid a {
-  color: #65cfff;
-}
-
-/* Better keyboard focus */
-a:focus-visible,
-button:focus-visible {
-  outline-color: #00b9e8;
+.table-wrap .best-value {
+    background: #cce6ff !important;
+    color: #064b91;
 }
