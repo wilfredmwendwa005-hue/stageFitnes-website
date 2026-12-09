@@ -29,18 +29,22 @@ const greeting = document.getElementById("greeting");
 if (greeting) {
   const hour = new Date().getHours();
   let message;
+  let swahiliMessage;
 
   if (hour < 12) {
     message = "Good morning";
+    swahiliMessage = "Habari za asubuhi";
   } else if (hour < 17) {
     message = "Good afternoon";
+    swahiliMessage = "Habari za mchana";
   } else {
     message = "Good evening";
+    swahiliMessage = "Habari za jioni";
   }
 
-  greeting.textContent = message + ", Comrade! Ready to train?";
+  greeting.innerHTML =
+    message + ", Comrade! Ready to train?<br>" + swahiliMessage;
 }
-
 
 // 4. Membership form response (demo only; no server stores the form)
 const joinForm = document.getElementById("join-form");
