@@ -1,1 +1,1 @@
-# stageFitnes-website
+# StageFitness-website
