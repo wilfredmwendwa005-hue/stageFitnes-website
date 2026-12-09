@@ -1,112 +1,86 @@
 
-/* =========================================
-   STAGEFITNESS PREMIUM BLUE UPGRADE
-========================================= */
+/* STAGEFITNESS — PREMIUM BLUE FINISH */
 
+/* Main brand colours */
 :root {
   --primary: #087cff;
   --primary-dark: #0056c7;
-  --ink: #172536;
-  --muted: #66788a;
-  --light: #f3f8ff;
-  --dark: #07172b;
 }
 
-body {
-  background: #ffffff;
-  color: var(--ink);
+/* Correct hero image location */
+.hero {
+  background-image:
+    linear-gradient(90deg, rgba(10,18,26,.88), rgba(10,18,26,.48)),
+    url("images/hero.jpg");
 }
 
+/* Blue logo */
 .logo-mark {
   background: linear-gradient(135deg, #087cff, #00cfff);
-  box-shadow: 0 4px 15px rgba(8,124,255,.25);
+  box-shadow: 0 3px 14px rgba(8,124,255,.25);
 }
 
-.accent,
-.hero h1 span {
+/* Blue heading highlights */
+.accent {
   color: #00b9e8;
 }
 
-.eyebrow {
-  color: #087cff;
+.hero h1 span {
+  color: #55d9ff;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
-  background: #087cff;
-  color: #fff;
-}
-
+/* Professional blue buttons */
 .btn {
   background: linear-gradient(135deg, #087cff, #0056c7);
-  box-shadow: 0 5px 15px rgba(8,124,255,.2);
+  transition: .25s ease;
 }
 
 .btn:hover {
   background: #0056c7;
   transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(8,124,255,.25);
 }
 
-.btn-outline {
-  background: transparent;
-  border: 2px solid #fff;
+/* Active navigation */
+.nav-links a:hover,
+.nav-links a.active {
+  background: #087cff;
 }
 
+/* Blue offer banner */
 .offer-banner {
   background: #edf6ff;
   border-left-color: #087cff;
 }
 
 .offer-banner strong,
-.tag,
-.tick-list li::before {
+.tick-list li::before,
+.tag {
   color: #087cff;
 }
 
-.section-soft {
-  background: #f3f8ff;
-}
-
+/* Soft card hover effect */
 .class-card {
-  border: 1px solid #e4edf7;
-  transition: transform .25s, box-shadow .25s;
+  transition: transform .25s ease, box-shadow .25s ease;
 }
 
 .class-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 28px rgba(8,124,255,.12);
+  box-shadow: 0 12px 28px rgba(8,124,255,.13);
 }
 
-.quote-card {
-  background: linear-gradient(135deg, #07172b, #12365b);
-}
-
-.quote-name {
-  color: #6edcff;
-}
-
+/* Opening hours */
 .info-box {
   border-top-color: #087cff;
 }
 
-.page-banner {
-  background: linear-gradient(115deg, #07172b, #164b80);
-}
-
-.site-footer {
-  background: #07172b;
-}
-
+/* Footer links */
 .footer-grid a {
-  color: #6edcff;
+  color: #65cfff;
 }
 
-.top-btn {
-  border-color: #6edcff;
-}
-
-.top-btn:hover {
-  background: #087cff;
-  border-color: #087cff;
-  color: #fff;
+/* Better keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline-color: #00b9e8;
 }
