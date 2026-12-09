@@ -166,7 +166,7 @@ summary:focus-visible {
 .hero {
   background:
     linear-gradient(90deg, rgba(3, 8, 17, .94), rgba(3, 8, 17, .58)),
-    url("../images/hero.jpg") center/cover no-repeat;
+    url("images/hero.jpg") center/cover no-repeat;
   color: #fff;
   padding: 6rem 0 6.5rem;
   border-bottom: 1px solid var(--border);
