@@ -1,72 +1,860 @@
- /* StageFitness - external stylesheet */
-:root{--primary:#f05a28;--primary-dark:#d94718;--ink:#18212b;--muted:#667085;--light:#f4f6f8;--dark:#101820;--radius:14px;--shadow:0 8px 24px rgba(16,24,32,.09)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
-img{max-width:100%;display:block;border-radius:var(--radius)}
-a{color:var(--primary-dark);text-decoration:none}
-a:hover{text-decoration:underline}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #ffb08f;outline-offset:3px}
-.container{width:min(1120px,92%);margin-inline:auto}
-.site-header{background:var(--dark);color:#b42727;position:sticky;top:0;z-index:20;box-shadow:0 3px 14px rgba(0,0,0,.16)}
-.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:.65rem;color:#35de70;font-size:1.3rem;font-weight:800;line-height:1.1}
-.logo:hover{text-decoration:none}.logo-mark{display:grid;place-items:center;width:44px;height:44px;background:var(--primary);border-radius:12px;color:#fff;font-size:1.05rem}
-.logo small{display:block;font-size:.55rem;letter-spacing:2px;color:#c6cbd1;margin-top:4px}.accent{color:var(--primary)}
-.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
-.nav-links a{display:block;color:#4b7096;padding:.65rem .9rem;border-radius:8px;font-weight:700}
-.nav-links a:hover,.nav-links a.active{background:var(--primary);color:#fff;text-decoration:none}
-.menu-toggle{display:none;background:transparent;border:1px solid #64707c;color:#fff;padding:.55rem .8rem;border-radius:8px;font-weight:700}
-.hero{background:linear-gradient(90deg,rgba(10,18,26,.88),rgba(10,18,26,.48)),url("images/hero.jpg") center/cover no-repeat;color:#fff;padding:6rem 0 6.5rem}
-.hero-content{max-width:1120px}.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:2px;color:var(--primary);margin:0 0 .5rem}
-.hero h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.06;margin:.4rem 0 1rem;max-width:760px}
-.hero h1 span{color:#ff8156}.hero-lead{font-size:1.12rem;max-width:620px;color:#e8edf2}
-.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
-.btn{display:inline-block;border:0;border-radius:9px;background:var(--primary);color:#fff;padding:.8rem 1.25rem;font:inherit;font-weight:800;cursor:pointer}
-.btn:hover{background:var(--primary-dark);color:#fff;text-decoration:none}
-.btn-outline{background:transparent;border:2px solid #fff}.btn-outline:hover{background:#fff;color:var(--dark)}
-.btn-secondary{background:#e8edf2;color:var(--ink)}.btn-secondary:hover{background:#d5dce3;color:var(--ink)}
-.greeting{font-weight:700;color:#fff;margin-top:1.4rem}
-.offer-banner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:#fff0e9;border-left:5px solid var(--primary);padding:1rem 1.2rem;margin-top:1.5rem;border-radius:10px}
-.offer-banner strong{color:var(--primary-dark)}.offer-banner span{flex:1}.offer-banner a{font-weight:800}
-.section{padding-top:4rem;padding-bottom:4rem}
-.section-soft{background:var(--light)}
-.section-heading{text-align:center;margin-bottom:2rem}.section-heading h2{margin:.2rem 0;font-size:2rem}.section-heading p{color:var(--muted);margin:.2rem 0}
-h1,h2,h3{line-height:1.2}h2{font-size:1.8rem;margin-top:0}h3{font-size:1.2rem}
-.two-col{display:flex;gap:2.5rem;align-items:center;flex-wrap:wrap}.two-col>*{flex:1 1 300px;min-width:0}
-figure{margin:0}figcaption{font-size:.88rem;color:var(--muted);margin-top:.55rem}
-.tick-list{list-style:none;padding:0}.tick-list li{padding:.45rem 0 .45rem 1.8rem;position:relative}.tick-list li::before{content:"✓";position:absolute;left:0;color:var(--primary);font-weight:900}
-.text-link{font-weight:800}.card-grid{display:flex;flex-wrap:wrap;gap:1.3rem}
-.class-card{flex:1 1 260px;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-.class-card img{width:100%;height:190px;object-fit:cover;border-radius:0}.card-body{padding:1.2rem}.card-body h3{margin:.25rem 0}.card-body p{color:var(--muted)}.card-body a{font-weight:800}
-.tag{font-size:.7rem;letter-spacing:1px;color:var(--primary-dark);font-weight:900}
-.quote-card{background:var(--dark);color:#fff;padding:2rem;border-radius:var(--radius)}.quote-card blockquote{font-size:1.2rem;margin:1rem 0}.quote-name{color:#ffad8e;font-weight:700}
-.info-box{background:#fff;padding:1.6rem;border-radius:var(--radius);box-shadow:var(--shadow);border-top:5px solid var(--primary)}
-.info-box p{margin:.65rem 0}
-.page-banner{background:linear-gradient(115deg,#17232e,#293d4c);color:#fff;padding:3.2rem 0}.page-banner h1{font-size:clamp(2rem,5vw,3.2rem);margin:.2rem 0}.page-banner p:last-child{color:#d8e0e7}
-.table-wrap{width:100%;overflow-x:auto;border-radius:10px;box-shadow:var(--shadow);margin:1rem 0 1.5rem}
-table{width:100%;border-collapse:collapse;background:#fff;min-width:520px}
-caption{text-align:left;font-weight:800;padding:1rem;background:#fff;color:var(--ink)}
-th,td{padding:.85rem 1rem;border-bottom:1px solid #e6e9ed;text-align:left}
-thead th{background:var(--dark);color:#fff}tbody th{background:#f7f8fa}tbody tr:nth-child(even) td{background:#fafbfc}
-tfoot td{font-size:.88rem;color:var(--muted);background:#f7f8fa}
-.best-value{background:#ffe2d3!important;font-weight:800;color:#87300e}
-.description-list dt{font-weight:800;color:var(--primary-dark);margin-top:.9rem}.description-list dd{margin:.15rem 0 0 1rem;color:var(--muted)}
-.steps-list li{padding:.35rem 0}.description-list,.steps-list{padding-left:1.2rem}
-details{background:#fff;border-radius:var(--radius);padding:.9rem 1rem;margin-bottom:.7rem;box-shadow:0 2px 8px rgba(0,0,0,.04)}
-summary{font-weight:800;cursor:pointer}details p{margin-bottom:.2rem;color:var(--muted)}
-form{max-width:850px}fieldset{border:1px solid #d9dfe5;border-radius:12px;padding:1.2rem;margin:1.2rem 0;background:#fff}
-legend{font-weight:800;padding:0 .45rem;color:var(--primary-dark)}
-label{display:block;font-weight:700;margin:.8rem 0 .25rem}
-input:not([type=checkbox]):not([type=radio]),select,textarea{display:block;width:100%;padding:.75rem .85rem;border:1px solid #cbd2d9;border-radius:8px;font:inherit;background:#fff}
-input[type=checkbox],input[type=radio]{accent-color:var(--primary);margin-right:.4rem}
-.choice-group{background:#f8f9fb}.choice-group label,.agree{display:inline-flex;align-items:center;gap:.25rem;margin:.45rem 1rem .3rem 0;font-weight:500}
-.required{color:#d22;font-weight:900}.form-buttons{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
-.form-message{padding:1rem;background:#dcfce7;color:#14532d;border-radius:10px;font-weight:700}
-.site-footer{background:var(--dark);color:#d8e0e7;padding:2.5rem 0 1rem}.footer-grid{display:flex;gap:2rem;flex-wrap:wrap}.footer-grid>div{flex:1 1 220px}.footer-grid h3{color:#fff}.footer-grid a{color:#ff9a75}.footer-logo{margin-bottom:.8rem}.footer-bottom{border-top:1px solid #39434d;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}.footer-bottom p{margin:0}.top-btn{background:transparent;border:1px solid #71808d;color:#fff;padding:.5rem .8rem;border-radius:8px;cursor:pointer}
-.bmi-layout{display:flex;gap:2rem;align-items:flex-start;flex-wrap:wrap}.bmi-card,.bmi-info{flex:1 1 320px;min-width:0}
-@media(max-width:700px){
- .header-inner{padding:.7rem 0}.menu-toggle{display:block}.main-nav{width:100%}.nav-links{display:none;flex-direction:column;gap:.25rem;padding:.5rem 0 1rem}.nav-links.open{display:flex}
- .nav-links a{padding:.7rem}.hero{padding:4rem 0}.hero h1{font-size:2.5rem}.section{padding-top:2.7rem;padding-bottom:2.7rem}.offer-banner{align-items:flex-start;flex-direction:column;gap:.4rem}
- .two-col{gap:1.5rem}.footer-bottom{align-items:flex-start;flex-direction:column}
+
+/* =====================================================
+   STAGEFITNESS — COMPLETE EXTERNAL STYLESHEET
+   Original design preserved + selected premium upgrades
+===================================================== */
+
+/* 1. MAIN DESIGN VARIABLES */
+:root {
+  --primary: #f05a28;
+  --primary-dark: #d94718;
+  --ink: #18212b;
+  --muted: #667085;
+  --light: #f4f6f8;
+  --dark: #101820;
+  --radius: 14px;
+  --shadow: 0 8px 24px rgba(16,24,32,.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  line-height: 1.65;
+  background: #fff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: var(--radius);
+}
+
+a {
+  color: var(--primary-dark);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #ffb08f;
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin-inline: auto;
+}
+
+/* 2. HEADER AND NAVIGATION */
+
+.site-header {
+  background: var(--dark);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 3px 14px rgba(0,0,0,.16);
+}
+
+.header-inner {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+.logo-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: var(--primary);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.logo small {
+  display: block;
+  font-size: .55rem;
+  letter-spacing: 2px;
+  color: #c6cbd1;
+  margin-top: 4px;
+}
+
+.accent {
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  gap: .35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: block;
+  color: #e8edf2;
+  padding: .65rem .9rem;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid #64707c;
+  color: #fff;
+  padding: .55rem .8rem;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+/* 3. HERO SECTION */
+
+.hero {
+  background:
+    linear-gradient(90deg,rgba(10,18,26,.88),rgba(10,18,26,.48)),
+    url("images/hero.jpg") center/cover no-repeat;
+  color: #fff;
+  padding: 6rem 0 6.5rem;
+}
+
+.hero-content {
+  max-width: 1120px;
+}
+
+.eyebrow {
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--primary);
+  margin: 0 0 .5rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem,6vw,4.7rem);
+  line-height: 1.06;
+  margin: .4rem 0 1rem;
+  max-width: 760px;
+}
+
+.hero h1 span {
+  color: #ff8156;
+}
+
+.hero-lead {
+  font-size: 1.12rem;
+  max-width: 620px;
+  color: #e8edf2;
+}
+
+.hero-actions {
+  display: flex;
+  gap: .8rem;
+  flex-wrap: wrap;
+  margin-top: 1.7rem;
+}
+
+.greeting {
+  font-weight: 700;
+  color: #fff;
+  margin-top: 1.4rem;
+}
+
+/* 4. BUTTONS */
+
+.btn {
+  display: inline-block;
+  border: 0;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  padding: .8rem 1.25rem;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  color: #fff;
+  text-decoration: none;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #fff;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: var(--dark);
+}
+
+.btn-secondary {
+  background: #e8edf2;
+  color: var(--ink);
+}
+
+.btn-secondary:hover {
+  background: #d5dce3;
+  color: var(--ink);
+}
+
+/* 5. OFFER BANNER */
+
+.offer-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  background: #fff0e9;
+  border-left: 5px solid var(--primary);
+  padding: 1rem 1.2rem;
+  margin-top: 1.5rem;
+  border-radius: 10px;
+}
+
+.offer-banner strong {
+  color: var(--primary-dark);
+}
+
+.offer-banner span {
+  flex: 1;
+}
+
+.offer-banner a {
+  font-weight: 800;
+}
+
+/* 6. GENERAL SECTIONS */
+
+.section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.section-soft {
+  background: var(--light);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-heading h2 {
+  margin: .2rem 0;
+  font-size: 2rem;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin: .2rem 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+/* 7. GENERAL CONTENT LAYOUT */
+
+.two-col {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.two-col > * {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: .88rem;
+  color: var(--muted);
+  margin-top: .55rem;
+}
+
+/* 8. WHY CHOOSE US */
+
+.tick-list {
+  list-style: none;
+  padding: 0;
+}
+
+.tick-list li {
+  padding: .45rem 0 .45rem 1.8rem;
+  position: relative;
+}
+
+.tick-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: 900;
+}
+
+.text-link {
+  font-weight: 800;
+}
+
+/* =====================================================
+   9. POPULAR CLASSES — PREMIUM BLUE DESIGN
+   Only the homepage class section is affected.
+===================================================== */
+
+/* Change only the background of the Popular Classes section */
+main > section.section-soft:has(.card-grid) {
+  background: linear-gradient(180deg,#edf6ff 0%,#f7fbff 100%);
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.3rem;
+}
+
+.class-card {
+  flex: 1 1 260px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e1efff;
+  box-shadow: 0 8px 25px rgba(8,124,255,.09);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.class-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(8,124,255,.17);
+}
+
+.class-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.card-body {
+  padding: 1.2rem;
+}
+
+.card-body h3 {
+  margin: .25rem 0;
+}
+
+.card-body p {
+  color: var(--muted);
+}
+
+.card-body a {
+  font-weight: 800;
+  color: #087cff;
+}
+
+.tag {
+  font-size: .7rem;
+  letter-spacing: 1px;
+  color: #087cff;
+  font-weight: 900;
+}
+
+/* =====================================================
+   10. MEMBER STORIES — PREMIUM BLUE DESIGN
+   Only the testimonial card is affected.
+===================================================== */
+
+.quote-card {
+  background: linear-gradient(135deg,#102b49,#087cff);
+  color: #fff;
+  padding: 2rem;
+  border-radius: 18px;
+  border: 1px solid #268fff;
+  box-shadow: 0 10px 28px rgba(8,124,255,.16);
+}
+
+.quote-card .eyebrow {
+  color: #a9e7ff;
+}
+
+.quote-card h2 {
+  color: #fff;
+}
+
+.quote-card blockquote {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.quote-card .quote-name {
+  color: #a9e7ff;
+  font-weight: 700;
+}
+
+/* 11. OPENING HOURS */
+
+.info-box {
+  background: #fff;
+  padding: 1.6rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 5px solid var(--primary);
+}
+
+.info-box p {
+  margin: .65rem 0;
+}
+
+/* 12. OTHER PAGE BANNERS */
+
+.page-banner {
+  background: linear-gradient(115deg,#17232e,#293d4c);
+  color: #fff;
+  padding: 3.2rem 0;
+}
+
+.page-banner h1 {
+  font-size: clamp(2rem,5vw,3.2rem);
+  margin: .2rem 0;
+}
+
+.page-banner p:last-child {
+  color: #d8e0e7;
+}
+
+/* =====================================================
+   13. WEEKLY CLASS TIMETABLE — PREMIUM BLUE DESIGN
+   Targets only the timetable on classes.html.
+   Membership and BMI tables remain unchanged.
+===================================================== */
+
+main > section.container.section > .section-heading + .table-wrap {
+  border: 1px solid #d9eaff;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(8,124,255,.09);
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+}
+
+main > section.container.section > .section-heading + .table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  min-width: 520px;
+}
+
+main > section.container.section > .section-heading + .table-wrap caption {
+  text-align: left;
+  font-weight: 800;
+  padding: 1rem;
+  background: #edf6ff;
+  color: #064b91;
+}
+
+main > section.container.section > .section-heading + .table-wrap thead th {
+  background: linear-gradient(135deg,#087cff,#0056c7);
+  color: #fff;
+}
+
+main > section.container.section > .section-heading + .table-wrap th,
+main > section.container.section > .section-heading + .table-wrap td {
+  padding: .85rem 1rem;
+  border-bottom: 1px solid #e6e9ed;
+  text-align: left;
+}
+
+main > section.container.section > .section-heading + .table-wrap tbody th {
+  background: #edf6ff;
+  color: #064b91;
+}
+
+main > section.container.section > .section-heading + .table-wrap tbody tr:nth-child(even) td {
+  background: #edf6ff;
+}
+
+main > section.container.section > .section-heading + .table-wrap tbody tr:hover td {
+  background: #dceeff;
+}
+
+main > section.container.section > .section-heading + .table-wrap tfoot td {
+  font-size: .88rem;
+  color: #52677d;
+  background: #f4f8fd;
+}
+
+/* 14. ALL OTHER TABLES — ORIGINAL DESIGN */
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  margin: 1rem 0 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  min-width: 520px;
+}
+
+caption {
+  text-align: left;
+  font-weight: 800;
+  padding: 1rem;
+  background: #fff;
+  color: var(--ink);
+}
+
+th, td {
+  padding: .85rem 1rem;
+  border-bottom: 1px solid #e6e9ed;
+  text-align: left;
+}
+
+thead th {
+  background: var(--dark);
+  color: #fff;
+}
+
+tbody th {
+  background: #f7f8fa;
+}
+
+tbody tr:nth-child(even) td {
+  background: #fafbfc;
+}
+
+tfoot td {
+  font-size: .88rem;
+  color: var(--muted);
+  background: #f7f8fa;
+}
+
+.best-value {
+  background: #ffe2d3 !important;
+  font-weight: 800;
+  color: #87300e;
+}
+
+/* 15. CLASS DESCRIPTIONS AND LISTS */
+
+.description-list dt {
+  font-weight: 800;
+  color: var(--primary-dark);
+  margin-top: .9rem;
+}
+
+.description-list dd {
+  margin: .15rem 0 0 1rem;
+  color: var(--muted);
+}
+
+.steps-list li {
+  padding: .35rem 0;
+}
+
+.description-list,
+.steps-list {
+  padding-left: 1.2rem;
+}
+
+/* 16. FAQ */
+
+details {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: .9rem 1rem;
+  margin-bottom: .7rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,.04);
+}
+
+summary {
+  font-weight: 800;
+  cursor: pointer;
+}
+
+details p {
+  margin-bottom: .2rem;
+  color: var(--muted);
+}
+
+/* 17. MEMBERSHIP FORMS */
+
+form {
+  max-width: 850px;
+}
+
+fieldset {
+  border: 1px solid #d9dfe5;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin: 1.2rem 0;
+  background: #fff;
+}
+
+legend {
+  font-weight: 800;
+  padding: 0 .45rem;
+  color: var(--primary-dark);
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin: .8rem 0 .25rem;
+}
+
+input:not([type=checkbox]):not([type=radio]),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: .75rem .85rem;
+  border: 1px solid #cbd2d9;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+}
+
+input[type=checkbox],
+input[type=radio] {
+  accent-color: var(--primary);
+  margin-right: .4rem;
+}
+
+.choice-group {
+  background: #f8f9fb;
+}
+
+.choice-group label,
+.agree {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  margin: .45rem 1rem .3rem 0;
+  font-weight: 500;
+}
+
+.required {
+  color: #d22;
+  font-weight: 900;
+}
+
+.form-buttons {
+  display: flex;
+  gap: .7rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.form-message {
+  padding: 1rem;
+  background: #dcfce7;
+  color: #14532d;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* 18. FOOTER */
+
+.site-footer {
+  background: var(--dark);
+  color: #d8e0e7;
+  padding: 2.5rem 0 1rem;
+}
+
+.footer-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-grid > div {
+  flex: 1 1 220px;
+}
+
+.footer-grid h3 {
+  color: #fff;
+}
+
+.footer-grid a {
+  color: #ff9a75;
+}
+
+.footer-logo {
+  margin-bottom: .8rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid #39434d;
+  margin-top: 1.8rem;
+  padding-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.top-btn {
+  background: transparent;
+  border: 1px solid #71808d;
+  color: #fff;
+  padding: .5rem .8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* 19. BMI CALCULATOR — ORIGINAL SUPPORT */
+
+.bmi-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.bmi-card,
+.bmi-info {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+/* 20. MOBILE RESPONSIVENESS */
+
+@media(max-width:700px) {
+
+  .header-inner {
+    padding: .7rem 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    width: 100%;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: .25rem;
+    padding: .5rem 0 1rem;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: .7rem;
+  }
+
+  .hero {
+    padding: 4rem 0;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .section {
+    padding-top: 2.7rem;
+    padding-bottom: 2.7rem;
+  }
+
+  .offer-banner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .4rem;
+  }
+
+  .two-col {
+    gap: 1.5rem;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .card-grid {
+    flex-direction: column;
+  }
+
+  .class-card {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+
+  .quote-card {
+    padding: 1.5rem;
+  }
 }
