@@ -878,13 +878,68 @@ body.dark {
   color: #f1f5f9;
 }
 
-/* Dark mode content areas */
+
+/* StageFitness Dark Mode */
+
+/* Main page */
+body.dark {
+  background-color: #111827;
+  color: #f1f5f9;
+}
+
+/* Header and footer */
+body.dark .site-header,
+body.dark .site-footer {
+  background-color: #080d18;
+  color: #f1f5f9;
+}
+
+/* Main dark sections */
 body.dark .section-soft,
 body.dark .class-card,
 body.dark .quote-card,
 body.dark .bmi-card,
-body.dark .bmi-info,
-body.dark .table-wrap {
+body.dark .bmi-info {
   background-color: #1e293b;
   color: #f1f5f9;
 }
+
+/* Preserve white boxes and their original dark text */
+body.dark .form-card,
+body.dark .form-message,
+body.dark .white-box {
+  background-color: #ffffff;
+  color: #18212b;
+}
+
+/* Text inside preserved white boxes */
+body.dark .form-card *,
+body.dark .form-message *,
+body.dark .white-box * {
+  color: #18212b;
+}
+
+/* Tables */
+body.dark .table-wrap {
+  background-color: #ffffff;
+  color: #18212b;
+}
+
+/* General headings */
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+  color: inherit;
+}
+
+/* Navigation links */
+body.dark nav a {
+  color: #f1f5f9;
+}
+
+/* Dark mode button */
+body.dark #dark-mode-toggle {
+  background-color: #f1f5f9;
+  color: #111827;
+}
+
