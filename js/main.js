@@ -84,3 +84,17 @@ if (joinForm) {
     joinForm.reset();
   });
 }
+// 5. Dark Mode Toggle
+const darkModeButton = document.getElementById("dark-mode-toggle");
+
+if (darkModeButton) {
+  darkModeButton.addEventListener("click", function () {
+    document.body.classList.toggle("dark");
+
+    const isDark = document.body.classList.contains("dark");
+
+    darkModeButton.textContent = isDark
+      ? "☀️ Light Mode"
+      : "🌙 Dark Mode";
+  });
+}
