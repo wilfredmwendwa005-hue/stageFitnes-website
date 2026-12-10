@@ -888,11 +888,3 @@ body.dark .table-wrap {
   background-color: #1e293b;
   color: #f1f5f9;
 }
-
-body.dark h1,
-body.dark h2,
-body.dark h3,
-body.dark p,
-body.dark label {
-  color: inherit;
-}
