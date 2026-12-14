@@ -942,4 +942,48 @@ body.dark #dark-mode-toggle {
   background-color: #f1f5f9;
   color: #111827;
 }
+/* Trainers page navigation dropdown */
+.trainers-page .header-inner {
+  position: relative;
+}
+
+.trainers-page #nav-links {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 1000;
+  flex-direction: column;
+  gap: 0;
+  min-width: 190px;
+  padding: 12px;
+  background: #101820;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.trainers-page #nav-links.open {
+  display: flex;
+}
+
+.trainers-page #nav-links a {
+  display: block;
+  padding: 12px;
+  color: #00cfff;
+  text-decoration: none;
+}
+
+.trainers-page #nav-links a:hover {
+  background: #1e293b;
+  color: white;
+}
+
+.trainers-page #menu-toggle {
+  background: #00cfff;
+  color: #101820;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
 
